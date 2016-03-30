@@ -57,6 +57,9 @@ Now compile and install cgit as follows. This installs the cgit.cgi at /usr/loca
 
 > `git submodule update`
 
+After running this command, it will add git://git.kernel.org/pub/scm/git/git.git to the .git/config file.
+Replace the same "http://git.kernel.org/pub/scm/git/git.git"
+
 > `make`
 
 > `sudo make install`
